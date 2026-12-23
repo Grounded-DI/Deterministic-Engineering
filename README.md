@@ -18,6 +18,7 @@ Engineering review often depends on making assumptions, thresholds, state transi
 
 | Artifact | What it contains | Evidence status |
 | --- | --- | --- |
+| [Beyond Local Optimization (revised 23 Dec 2026)](research/2026-12-beyond-local-optimization/Beyond_Local_Optimization_Revised.pdf) and [machine-readable summary](research/2026-12-beyond-local-optimization/publication.json) | Independent Ahmed-body whole-body aerodynamics, pressure bounds, DrivAerML scalar prediction, and archived design selection. | **QUALIFIED NUMERICAL / MATHEMATICAL RESULTS** — no physical vehicle validation; sustained adjusted drag reduction above 1% remains unproven. [December record](https://github.com/Grounded-DI/Deterministic-Engineering/tree/main/research/2026-12-beyond-local-optimization) |
 | [`Proof_of_Determinism_Radiology_Scan.pdf`](Proof_of_Determinism_Radiology_Scan.pdf) | A dated “Triple-Run Audit” record comparing three radiology-report runs; it states that fields matched except for run-specific metadata and SHA-256 values. | **RECORDED TRIPLE-RUN RESULT** — the PDF is inspectable, but the underlying runtime and runs are not included. |
 | [`RocketAnalyzer_v6_ConsoleStyle.pdf`](RocketAnalyzer_v6_ConsoleStyle.pdf) and [`RocketAnalyzer_v6_LaunchDeck.pdf`](RocketAnalyzer_v6_LaunchDeck.pdf) | Gatekeeper Redline examples showing ambiguous input blocked and a structured propulsion anomaly expanded; the records report 0 observed hallucinations in the displayed runs and include a statistical caveat. | **REPORTED DEMONSTRATION** — creator-produced PDF records, not an independent aerospace audit. |
 | [`DI_Rocket_Analyzer_v10_Demo.md`](DI_Rocket_Analyzer_v10_Demo.md) | An inline Python command/state logic example for an armed fuel stage, manual override, and not-ready launch state, plus future-module descriptions. | **DOCUMENTED INLINE EXAMPLE** — no standalone Python file or execution result is present. |
@@ -141,6 +142,8 @@ Suggested citation:
 
 ## Related Public Records
 
+- [December 2026 publication record: Beyond Local Optimization](https://github.com/Grounded-DI/Deterministic-Engineering/tree/main/research/2026-12-beyond-local-optimization)
+
 - [Grounded DI — Deterministic Intelligence](https://github.com/Grounded-DI/deterministic-intelligence)
 - [DI_Principles-](https://github.com/Grounded-DI/DI_Principles-)
 - [DI-Weather](https://github.com/Grounded-DI/DI-Weather)
@@ -151,3 +154,6 @@ Suggested citation:
 **ACTIVE PUBLIC PROTOTYPE / DOCUMENTARY ARCHIVE.** The dated records support technical orientation, provenance review, and commercial evaluation. Engineering deployment requires separately validated implementation and qualified review.
 
 #DeterministicEngineering #EngineeringAI #AerospaceDiagnostics #FailureAnalysis #Auditability #Provenance #GroundedDI
+
+
+#Aerodynamics #CFD #EngineeringResearch

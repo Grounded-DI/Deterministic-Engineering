@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Report",
+  "publication_id": "GDI-ENG-2026-12-BEYOND-LOCAL-OPTIMIZATION",
+  "title": "Beyond Local Optimization",
+  "subtitle": "Whole-Body Aerodynamic Improvement, Mathematical Bounds, and Computational Design Verification",
+  "edition": "Revised 23 December 2026",
+  "author": "Mark S. Weinstein",
+  "publisher": "Grounded DI Research",
+  "publication_date": "2026-12-23",
+  "document_type": "Engineering research monograph",
+  "pages": 56,
+  "artifact": {
+    "filename": "Beyond_Local_Optimization_Revised.pdf",
+    "url": "https://github.com/Grounded-DI/Deterministic-Engineering/blob/main/research/2026-12-beyond-local-optimization/Beyond_Local_Optimization_Revised.pdf",
+    "media_type": "application/pdf",
+    "bytes": 5267744,
+    "sha256": "a477fbb5dc440a77f61d808acd29ec02d839737829612b8084203e34bc60db4e",
+    "git_blob_sha": "e2b1c8daa1c5ecc1f889b2a5f5e7cad0a7c1be1a"
+  },
+  "summary": "Independent computational and mathematical study motivated by the public Mazda–OpenAI demonstration. It uses a public 25-degree Ahmed-body reference and DrivAerML data; no Mazda geometry is used.",
+  "findings": [
+    {
+      "topic": "Ahmed-body whole-body aerodynamics",
+      "result": "Coordinated roof-and-side geometry reduced computed drag by 0.854647% to 0.869354% on the aligned fine grid at 2 ms. All six registered numerical gates passed on aligned coarse and fine comparisons; lift decreased in every fine block.",
+      "status": "qualified_numerical_result"
+    },
+    {
+      "topic": "Central slant depression",
+      "result": "The candidate did not advance over the qualified incumbent: incremental adjusted savings of 8.675142, 6.049321, and 3.865804 counts were below the unchanged six-count gate in the final block.",
+      "status": "did_not_advance"
+    },
+    {
+      "topic": "Pressure-distribution bounds",
+      "result": "Mathematical bounds describe pressure distributions for specified force and moment targets. Frozen-pressure projection certificates are conditional and are not coupled-flow predictions.",
+      "status": "conditional_mathematical_result"
+    },
+    {
+      "topic": "DrivAerML scalar prediction",
+      "result": "On the reused procedural holdout, test MAPE was 1.661311% with 67 training cases and 0.930815% with 400. A subsequent 67-label model measured 1.330031%, or 1.266607% with geometry reference-area metadata. The holdout was not fully blind.",
+      "status": "reported_dataset_result"
+    },
+    {
+      "topic": "Archived design selection",
+      "result": "An adaptive common-area screen identified all 33 best eligible archived choices using 46 binary comparisons, necessary and sufficient for the stated information model. A separate prospective planar CFD workflow trial was neutral.",
+      "status": "retrospective_archive_result"
+    }
+  ],
+  "limitations": [
+    "No physical vehicle drag reduction is established.",
+    "A sustained drag reduction above 1% after registered force-closure adjustment remains unproven.",
+    "Startup-level calculations precede the registered windows.",
+    "Public case study provides motivation only; no Mazda geometry is used.",
+    "Companion source archives are separate from this PDF and are not included in this publication folder."
+  ],
+  "cross_links": {
+    "engineering_repository": "https://github.com/Grounded-DI/Deterministic-Engineering",
+    "december_repository": "https://github.com/Grounded-DI/Grounded-DI-2026-December",
+    "december_index": "https://github.com/Grounded-DI/Grounded-DI-2026-December/blob/main/README.md"
+  },
+  "hashtags": [
+    "#Aerodynamics",
+    "#CFD",
+    "#EngineeringResearch"
+  ]
+}
