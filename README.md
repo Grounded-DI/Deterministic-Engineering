@@ -153,7 +153,4 @@ Suggested citation:
 
 **ACTIVE PUBLIC PROTOTYPE / DOCUMENTARY ARCHIVE.** The dated records support technical orientation, provenance review, and commercial evaluation. Engineering deployment requires separately validated implementation and qualified review.
 
-#DeterministicEngineering #EngineeringAI #AerospaceDiagnostics #FailureAnalysis #Auditability #Provenance #GroundedDI
-
-
-#Aerodynamics #CFD #EngineeringResearch
+#Grounded-DI #DIEngineering 
